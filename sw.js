@@ -1,4 +1,4 @@
-const CACHE_NAME = 'money-tracker-v10-1-pwa';
+const CACHE_NAME = 'money-tracker-v10-3-pwa';
 const ASSETS = [
   './',
   './index.html',
@@ -32,7 +32,6 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
 
   const url = new URL(req.url);
-  // Jangan cache request lintas origin (mis. Web App Apps Script / API)
   if (url.origin !== self.location.origin) return;
 
   event.respondWith(
